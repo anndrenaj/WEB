@@ -69,4 +69,4 @@ hosted `og:image`, e.g. `/images/img_00.jpg`) to the final production domain whe
 ## Contact
 
 Bloomingbird Real Estate · Dubai, United Arab Emirates
-Web: www.bloomingbirdrealestate.ae · Email: admin@bloomingbirdre.ae
+
